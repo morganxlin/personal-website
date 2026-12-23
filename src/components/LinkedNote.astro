@@ -1,0 +1,24 @@
+---
+interface Props {
+  text: string;
+  links: Record<string, string | undefined>;
+}
+const { text, links } = Astro.props;
+
+// Match the first occurrence of each phrase, in paragraph order.
+const matches = Object.keys(links)
+  .map(phrase => ({ phrase, start: text.indexOf(phrase) }))
+  .filter(match => match.start >= 0)
+  .sort((a, b) => a.start - b.start);
+
+let cursor = 0;
+const parts = [];
+for (const { phrase, start } of matches) {
+  if (start < cursor) continue;
+  parts.push({ before: text.slice(cursor, start), phrase });
+  cursor = start + phrase.length;
+}
+---
+<p>{parts.map(({ before, phrase }) => (
+  <>{before}<a href={links[phrase]}>{phrase}</a></>
+))}{text.slice(cursor)}</p>

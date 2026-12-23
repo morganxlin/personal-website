@@ -1,0 +1,27 @@
+---
+import Page from "../layouts/Page.astro";
+import photos from "../data/photos.json";
+import { Image } from "astro:assets";
+const files = import.meta.glob<{ default: ImageMetadata }>("../photos/*", {
+  eager: true,
+});
+---
+
+<Page title="photos">
+  <h1>photos</h1>
+  {photos.map((photo) => {
+    const image = files["../photos/" + photo.file].default;
+    return (
+      <figure>
+        <a href={image.src} target="_blank" rel="noopener">
+          <Image
+            src={image}
+            alt={photo.alt}
+            width={Math.min(800, image.width)}
+          />
+        </a>
+        <figcaption>{photo.caption}</figcaption>
+      </figure>
+    );
+  })}
+</Page>

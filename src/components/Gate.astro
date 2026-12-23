@@ -1,0 +1,32 @@
+<svg class="print" viewBox="0 0 210 144" aria-hidden="true">
+  <path d="M62 99Q61 62 35 43M61 87Q54 59 76 26M138 82Q133 50 155 34M149 91Q164 59 187 62" />
+  {[
+    [37, 41, "var(--poppy)"],
+    [76, 24, "var(--butter)"],
+    [155, 32, "var(--poppy)"],
+    [185, 62, "var(--sky)"],
+  ].map(([x, y, c]) => (
+    <g transform={"translate(" + x + " " + y + ")"}>
+      <path
+        fill={c}
+        d="M-5-4C-18-19 9-21 6-6C22-10 15 12 5 5C12 21-11 17-7 6C-21 11-22-10-5-4Z"
+      />
+      <circle r="3" fill="var(--ink)" />
+    </g>
+  ))}
+  <path
+    fill="var(--leaf)"
+    d="M56 75Q34 76 28 57Q51 61 56 75M138 68Q118 63 116 41Q138 53 138 68M160 79Q183 71 185 90Z"
+  />
+  <path fill="#e5c48e" d="M38 78L172 76V86L38 88ZM38 111L174 110V121H38Z" />
+  {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+    <path
+      transform={"translate(" + (36 + 20 * i) + " 0)"}
+      fill="#f7e1b8"
+      d={"M0 132V" + (50 + Math.abs(3 - i) * 7) + "l8-9 8 9L15 132Z"}
+    />
+  ))}
+  <path fill="#edcf9f" d="M46 116L158 68L161 76L49 125Z" />
+  <circle cx="163" cy="94" r="4" fill="var(--ink)" />
+  <path d="M14 134L191 133M25 133L17 118M25 133L28 121M180 133L188 116" />
+</svg>

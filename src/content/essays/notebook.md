@@ -1,0 +1,40 @@
+---
+sample: true
+title: "Valedictory Address"
+date: "2025-05-20"
+draft: false
+summary: "this one had me shaking in my boots, but i am proud of how it turned out."
+related: [{"title": "the poem Return Key", "url": "/writing/poems/return-key"}]
+---
+
+Father Peter Martyr, Sister Martha, Sister Christine, Ms. Ajaka, Mrs. Loayza-Marcelo, faculty, family, friends and distinguished members of the Saint Vincent Ferrer graduating class of 2025. Hello everyone, I am truly honored to stand before you as the valedictorian of the Class of 2025.
+
+Can I just be the first to say — wowza! It’s incredible just how far we’ve come. From lying awake at night with pre-frosh orientation jitters to shaking off the fog of our COVID-era hibernation; from slowly uncovering what Sister Christine really meant when she called us “wise fools,” to pushing through the toughest year of college applications — we somehow went from tenderfeet to warriors.
+
+Now, as humans, we make approximately 35,000 choices on average each day. And while I’m definitely still a “wise fool,” many of my wiser friends and mentors have told me that each decision shapes who we are and the future we create. However, I’ll be honest. As a rosy-eyed eighth grader whose greatest flaw was and still is uncertainty, Ferrer was not initially my choice. 
+
+I never pictured myself in plaid skirts and a polo, reciting our daily prayer in homeroom. And I certainly didn’t expect the 40-minute train ride each morning from Brooklyn, sweating bullets as I speed-ran to make it through the doors of our cherished haven on 65th and Lex before the 7:55 bell. So when I asked my mom why she chose Ferrer for me, her answer was simple: she appreciated one of our school’s oldest policies that no one is allowed to sit alone at lunch. 
+
+But for the first two years, I spent most of my time wanting to be alone. I’d trade lunch to study my vocabularios for Ms. Moncada’s upcoming Spanish quizzes. And even when I finally made it to the Lower Church, surrounded by friends, I was glued to my Latin book — dropping catchy raps to remember declensions. School for me was about putting in the work, getting the A’s, and securing that golden Wonka ticket to my next phase in life. But I quickly realized that this robotic way of viewing school was lonely. 
+
+Ferrer taught me that staying in your own bubble is a choice — when you choose to let people in, you feel all the more alive. Monday usually feels like waking up in a horror movie where the villain is your calendar — but not when you’re engaging in casual homeroom small talk with your longtime locker buddy. Those 3 a.m. cram sessions may have had us questioning our entire existence, but frantically scrolling through a last-minute Quizlet and trauma-bonding over the test with a friend somehow made romanticizing our eye bags worth it. 
+
+Swim practice at 6 p.m. may bring tears, screams, and everything in between — but with your Falcon sisters, you somehow begin to appreciate each lap with a smile. Leading a club can feel intimidating — but when you’re doing it alongside your best friends, it suddenly becomes the highlight of your week. For me, Girls Who Code has been my second family or, as Mr. Miller (the king of punnery) likes to call it, our little code-erie. 
+
+And for my AP Euro friends, we may not recall which Louis declared “I am the state” although we probably should (Hint: the 14th), but we will always remember the good ole’ days when Mr. Deimling let us medieval dance for extra credit. Last but not least, I’m sure each of us has had at least one encounter with Akua. Akua — from the moment you step into a classroom with your unforgettable, signature melody and undeniable presence, you truly are the embodiment of Ferrer spirit and our class wouldn’t be the same without you. These are moments that have made me feel truly alive while getting to know all of you. 
+
+However, the substance of our Ferrer experience transcends even these life-defining moments. Like Mr. Hynes says, “You gotta know things girls” and at Ferrer, we take pride in our Dominican tradition—where the pursuit of truth, prayer, and study guide everything we do. Education is a two-way street, rooted in intentional choice. Our teachers have not only taught us, but also engaged with us thoughtfully, answering our questions with precision, passion, and maybe even a dash of humor; as students, we have chosen, day after day, to lean in, crave knowledge, and be present. 
+
+Thanks to Mr. Mullaney, we’ve learned that true understanding comes from digging deeper—and how to get real mileage out of an author’s words. (And yes, I now fully embrace my “antic disposition” like Hamlet when I’m losing it.) In Dr. Kumar’s class, we’ve done more than balance equations—we’ve learned that every problem, even tech ones, has a solution. In Ms. Moncada’s class, we’ve discovered that grit and perseverance are the keys to success—not just in language, but in life. And through Ms. T’s iconic Socratic seminars, we’ve found that voicing our thoughts (with evidence ofc) isn’t so scary after all. 
+
+I’d also like to thank our administration — from Sister Martha with her timeless pearls of wisdom and her signature “Peace and Joy,” to Sister Christine calling me ‘Professor’ in the halls as if silly me had a tenure—her clever one-liners always guaranteed to crack a smile, and finally to the immense care Ms. Ajaka and Mrs. Loayza bring to everything they do for our school—from catching people without ID’s like Pokemon to giving you a hug at every event they worked so hard to make special. And while I can’t possibly name every member of our faculty and staff, each of you has, in your own way, left an indelible mark on our lives. As we step into our futures, we will embrace challenges and continue on our journeys as curious, seekers of truth you all have taught us to be.
+
+Finally, we must express our gratitude to our parents — you chose to nurture us with unwavering love and support, even in moments when we struggled to believe in ourselves. To our ancestors and loved ones who have passed — you continue to guide us in spirit, reminding us that we stand on the shoulders of those who paved the way with strength and sacrifice. I’d like to give a heartfelt shoutout to my own incredible parents — whose hard work and unconditional love have made me the person I am today. 
+
+Thank you Momma and Dad for laughing at my robot dance moves but nonetheless, always empowering me to dance to the beat of my own drum and to lead with kindness. To my Nai Nai, Por Por, and Gong Gongs (my grandparents): thank you for being there for me since birth—from picking me up from elementary school every day to patiently enduring my broken Chinese. Wǒ ài nǐ. I hope to become even a fraction as wise, loving, and kind as you have been to me. And to my two wild, wonderfully chaotic siblings — thank you for putting up with all my middle-child energy and for keeping me grounded (or rather humbled) with your daily roasts.
+
+I didn’t choose Ferrer — Ferrer chose me. And as cheesy as that might sound, in many ways, Ferrer chose each of us to shape this beloved community. Now, as we step forth into the world as the next generation of problem-solvers and change-makers, let us remember to make choices that leave a positive mark on others’ lives — however big or small. 
+
+Before coming to Ferrer, I wasn’t sure what my faith truly meant to me. But through unraveling philosophical questions with Dr. Cassarà and interpreting Mrs. Grizzetti’s diagrams of Exitus and Reditus, I’ve come to understand that faith is a personal choice — guided by our virtues, values, and ultimately, by God. And sometimes, honoring the gifts He has given us means simply choosing to make one person’s day a little brighter, a little more alive. 
+
+So make bold and intentional choices—open your heart to relationships (past, present, and new), embrace the gift of daring to know, and express gratitude to those who matter most. To the class of 2025, I am thankful for each and every one of you. Valete!

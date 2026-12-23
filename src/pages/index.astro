@@ -1,0 +1,101 @@
+---
+import { Content as Villanova } from "../content/villanova.md";
+import { Content as About } from "../content/about.md";
+import LinkedNote from "../components/LinkedNote.astro";
+import Page from "../layouts/Page.astro";
+import profile from "../data/profile.json";
+import projects from "../data/projects.json";
+import advocacy from "../data/advocacy.json";
+import Letter from "../components/Letter.astro";
+import ReadingList from "../components/ReadingList.astro";
+import Constellation from "../components/Constellation.astro";
+import Garden from "../components/Garden.astro";
+const sections = { projects, advocacy };
+---
+
+<Page>
+  <header>
+    <Constellation>
+      <h1>{profile.name}</h1>
+      <p>{profile.intro}</p>
+    </Constellation>
+    <Garden />
+  </header>
+  <section id="about">
+    <h2>about</h2>
+    <About />
+    <div id="villanova" class="campus-notes"><Villanova /></div>
+  </section>
+  <div class="index">
+    {Object.entries(sections).map(([name, items]) => (
+      <section id={name}>
+        <h2>{name}</h2>
+        {items.map((item) => (
+          <details>
+            <summary>
+              <span>
+                <span class="work-title">{item.title}</span>
+                <span class="work-summary">{item.description}</span>
+              </span>
+              <time>{item.year}</time>
+              <svg class="flower" viewBox="0 0 36 36" aria-hidden="true">
+                <path d="M14 11C8-2 27-2 22 11C34 1 39 21 25 19C38 27 20 40 18 25C14 39-2 27 11 19C-4 23 2 2 14 11Z" />
+                <circle cx="18" cy="17" r="5" />
+              </svg>
+            </summary>
+            <div class="work-detail">
+              {"image" in item && item.image && <img src={item.image} alt={item.alt} />}
+              <div>
+                {item.note && ("inlineLinks" in item
+                  ? <LinkedNote text={item.note} links={item.inlineLinks} />
+                  : <p>{item.note}</p>)}
+                {"links" in item && <div class="work-links">
+                  {Object.entries(item.links).map(([label, url]) => (
+                    <a href={url}>{label}</a>
+                  ))}
+                </div>}
+                {"languages" in item && item.languages.length > 0 && (
+                  <div class="work-languages">
+                    {item.languages.map((language, index) => (
+                      <>{index > 0 && " ⋅ "}<span>{language}</span></>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          </details>
+        ))}
+      </section>
+    ))}
+    <section id="essays">
+      <h2><a href="/writing">thoughts <span aria-hidden="true">→</span></a></h2>
+      <ReadingList kind="essays" />
+    </section>
+  </div>
+  <Letter />
+  <footer>
+    <a href={"mailto:" + profile.email}>{profile.email}</a>
+    <a href={profile.linkedin}>LinkedIn</a>
+    <a href={profile.curius}>Curius</a>
+    <a href={profile.resume} target="_blank" rel="noopener">Resume</a>
+    <a href={profile.instagram}>Instagram</a>
+  </footer>
+</Page>
+
+<script>
+  // Without JavaScript the link still opens the notes via :target.
+  document.addEventListener("astro:page-load", () => {
+    const link = document.querySelector<HTMLAnchorElement>('#about a[href="#villanova"]');
+    const notes = document.getElementById("villanova");
+    if (!link || !notes) return;
+    link.setAttribute("aria-controls", notes.id);
+    link.setAttribute("aria-expanded", String(notes.matches(":target")));
+    link.onclick = (event) => {
+      event.preventDefault();
+      const open = link.getAttribute("aria-expanded") !== "true";
+      link.setAttribute("aria-expanded", String(open));
+      notes.hidden = !open;
+      notes.classList.toggle("expanded", open);
+    };
+  });
+</script>

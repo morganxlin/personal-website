@@ -1,0 +1,122 @@
+[
+  {
+    "sample": true,
+    "title": "Scout",
+    "year": "2026",
+    "description": "Like Pinterest, but for your ambitions",
+    "note": "I built Scout after getting frustrated with the lack of a simple, intuitive way to track application deadlines. If you stumble across exciting opportunities and want them to have a home beyond scattered bookmarks and spreadsheets, this one's for you. From internships and fellowships to hackathons and professional connections, Scout lets you create shared boards to organize opportunities, track deadlines, and keep meaningful contacts in one place.",
+    "links": {
+      "GitHub": "https://github.com/morganxlin/app-tracker",
+      "see it live": "https://scoutnow.vercel.app/"
+    },
+    "image": "/images/scout.png",
+    "alt": "try scout now!",
+    "languages": [
+      "TypeScript",
+      "React",
+      "TanStack",
+      "Tailwind CSS",
+      "Supabase",
+      "Vercel"
+    ]
+  },
+  {
+    "sample": true,
+    "title": "Verity",
+    "year": "2026",
+    "description": "Bringing accountability to prediction markets",
+    "note": "We built Verity to improve prediction market research while making autonomous AI spending more transparent and accountable. Our AI-powered research agent analyzes market contracts, identifies ambiguous resolution criteria, and determines what additional evidence is needed. It proposes information purchases using x402 and USDC within human-defined spending limits. We designed the system around ElevenLabs for voice-assisted approvals, EIP-3009 and cryptographic hashing for request-bound payments, and QuickNode Streams for on-chain transaction reconciliation.",
+    "links": {
+      "GitHub": "https://github.com/ubc-2026/verity",
+      "Devpost": "https://devpost.com/software/verity-73yjnr",
+      "see it live": "https://verityresearch.us/"
+    },
+    "image": "/images/prediction.png",
+    "alt": "demo",
+    "languages": [
+      "TypeScript",
+      "x402",
+      "USDC",
+      "EIP-3009",
+      "QuickNode",
+      "ElevenLabs",
+      "Gemini Exchange"
+    ]
+  },
+  {
+    "sample": true,
+    "title": "RepoDepot",
+    "year": "2025",
+    "description": "The second life of software",
+    "note": "How many great ideas are sitting untouched in GitHub repositories? Through consulting and building alongside other student developers, we noticed an interesting disconnect: businesses struggle to find tailored software solutions while talented developers build useful tools that never see the light of day. We built RepoDepot to bridge that gap, creating a two-sided marketplace where organizations can discover, adapt, and deploy existing software while developers earn from their unused projects.",
+    "links": {
+      "see it live": "https://repo-depot.lovable.app/",
+      "accepted into Lovable’s She Builds": "https://shebuilds.lovable.app/past-events"
+    },
+    "image": "/images/repo.png",
+    "alt": "website",
+    "languages": [
+      "Lovable",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase"
+    ]
+  },
+  {
+    "sample": true,
+    "title": "Demystifying Irish Tax Operations",
+    "year": "2025",
+    "description": "Following the money through messy financial data",
+    "note": "How do multinational companies shift profits across borders? As part of Villanova's MATCH Research Program, I built a financial document extraction pipeline that transforms inconsistent PDF filings into structured, machine-readable data. Using OCR correction, regex, fuzzy matching, and a four-layer validation framework, I reduced false positives by 87%, making it easier to identify and investigate potential patterns of corporate profit shifting.",
+    "links": {
+      "GitHub": "https://github.com/morganxlin/DoubleIrishResearch",
+      "MATCH": "https://www.villanova.edu/university/research-scholarship/crf/undergraduate-research/match-program.html"
+    },
+    "languages": [
+      "Python",
+      "NLP",
+      "OCR",
+      "Regex",
+      "JSON"
+    ]
+  },
+  {
+    "sample": true,
+    "title": "Tidbits",
+    "year": "2024",
+    "description": "Little moments, meaningful connections",
+    "note": "Know who they are, not just what they post. Social media makes it easier than ever to share our lives, yet we often know more about what people do than who they really are. Inspired by TheSlap from Nickelodeon's Victorious, I built Tidbits, a social journaling app where users can share everyday thoughts, photos, favorite songs, and weekly favorites through customizable multimedia entries.",
+    "links": {
+      "GitHub": "https://github.com/morganxlin/RNProject3",
+      "see it live": "https://canva.link/tidbits"
+    },
+    "image": "/images/tidbits.png",
+    "alt": "A neighborhood map with a red route winding through a park",
+    "languages": [
+      "React Native",
+      "TypeScript",
+      "Expo",
+      "Supabase",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "sample": true,
+    "title": "Artemis",
+    "year": "2021",
+    "description": "Making opportunity more accessible",
+    "note": "Finding college and internship opportunities can be overwhelming, especially when you don't know where to start. I built Artemis to bring these resources into one place and help students navigate their next steps with a little more confidence. Peep the pic of my sister and I speaking at the 2022 State of the District Address about our app!",
+    "links": {
+      "GitHub": "https://github.com/morganxlin/Artemis",
+      "CAC 2022 winner": "https://www.congressionalappchallenge.us/21-ny08/"
+    },
+    "image": "/images/cac.png",
+    "alt": "Two open notebooks and a yellow pencil",
+    "languages": [
+      "Python",
+      "Flask",
+      "Swift"
+    ]
+  }
+]

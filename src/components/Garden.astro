@@ -1,0 +1,221 @@
+---
+const essays = Astro.url.pathname.startsWith("/writing")
+  ? "#essays"
+  : "/writing#essays";
+---
+
+<svg class="garden" viewBox="0 0 520 362" aria-label="Garden map" role="group">
+  <defs>
+    <filter id="pencilLines">
+      <feTurbulence baseFrequency=".09" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.3" />
+    </filter>
+    <g id="tree">
+      <path
+        fill="inherit"
+        d="M-26-27Q-52-29-39-55Q-52-71-32-80Q-36-99-17-98Q0-126 17-102Q41-102 35-81Q54-68 39-50Q49-20 18-26Q-5-10-26-27Z"
+      />
+      <path
+        d="M-7 0Q0-38-24-58L-3-45L0-83L5-53L25-71L6-44L5-3L14 1Z"
+        fill="var(--paper)"
+      />
+      <path d="M-32-53l4-6m-5 1 3-4m43-23 5-6m0 8 5-6m-40 15 4-8M-5-6l4-15M-26-1l16 1M1 4l29-4" />
+    </g>
+    <g id="blossom">
+      <path d="M0 1Q12-25 0-53M5-16Q-16-14-19-36Q-3-34 5-16Q12-34 25-33Q19-18 5-16Z" />
+      <path
+        fill="inherit"
+        d="M-6-53C-34-54-19-78-6-65C-16-88 15-85 6-65C25-81 33-52 9-54C26-40 0-31 0-48C-12-32-27-49-6-53Z"
+      />
+      <circle cy="-58" r="5" fill="var(--butter)" />
+    </g>
+    <g id="shoot">
+      <path
+        fill="inherit"
+        d="M0-14Q-29-15-31-39Q-5-38 0-14Q7-45 32-42Q25-17 0-14Z"
+      />
+      <path d="M-3 0Q7-22-19-31M0-14L21-34M-18 0Q-8-5 18-1" />
+    </g>
+    <path id="spark" d="M0-13Q1-2 9 0Q1 1 0 13Q-2 1-9 0Q-1-2 0-13Z" fill="var(--butter)"/>
+  </defs>
+  <g class="trail">
+    <path d="M54 182C190 205 164 69 189 36M275 158C332 168 313 9 405 29M489 154Q498 211 373 201T178 264Q141 294 65 278M282 307Q315 365 367 350"/>
+    <path d="M29 242l-6-10m10 9 3-14M368 148l-3-10m6 10 6-12M186 318l-5-9m8 7 2-6"/>
+  </g>
+  <a href={essays} data-spot="essays" style="--paint:#8bb580">
+    <rect
+      x="13"
+      y="10"
+      width="163"
+      height="163"
+      fill="transparent"
+      stroke="none"
+    />
+    <g filter="url(#pencilLines)">
+      <use href="#tree" transform="translate(58 132) scale(.72)" />
+      <use href="#tree" transform="translate(119 127)" />
+    </g>
+    <!-- A swing in the branches -->
+    <path d="M130 81v34m16-40-1 40M126 114l24-1v5l-24 1Z" fill="var(--lavender)"/>
+    <text x="93" y="160">
+      essays
+    </text>
+  </a>
+  <a href="/writing/poems" data-spot="poems" style="--paint:var(--poppy)">
+    <rect
+      x="181"
+      y="9"
+      width="138"
+      height="130"
+      fill="transparent"
+      stroke="none"
+    />
+    <g filter="url(#pencilLines)">
+      <use
+        href="#blossom"
+        transform="translate(224 104) rotate(-17) scale(.73)"
+      />
+      <use href="#blossom" transform="translate(255 104)" />
+      <use
+        href="#blossom"
+        transform="translate(278 104) rotate(17) scale(.65)"
+      />
+      <path d="M204 105l89-1M231 109h24" />
+    </g>
+    <g transform="translate(302 36) rotate(26)">
+      <path fill="var(--lavender)" d="M0 0C-30-27-22 14 0 6C22 15 29-26 0 0Z"/>
+      <ellipse rx="12" ry="7" cy="8" fill="var(--butter)"/>
+      <path d="M-4 2v12M3 2v12M10 5l4-6M11 6l7-2"/>
+    </g>
+    <text x="250" y="127">
+      poems
+    </text>
+  </a>
+  <a href="/photos" data-spot="photos" style="--paint:var(--sky)">
+    <rect
+      x="339"
+      y="42"
+      width="145"
+      height="152"
+      fill="transparent"
+      stroke="none"
+    />
+    <g filter="url(#pencilLines)">
+      <path d="M350 153l7-96m104 105-4-98M344 67Q407 99 475 73M345 154l23-2m77 8 27 2" />
+      {[0, 1, 2].map((i) => (
+        <g
+          transform={
+            "translate(" +
+            (371 + i * 31) +
+            " " +
+            [78, 84, 82][i] +
+            ") rotate(" +
+            [13, 2, -9][i] +
+            ")"
+          }
+        >
+          <path class="wash" d="M0 0H26V36H0Z" />
+          <path d="M4 24l6-11 5 7 4-4 4 9H4ZM12-5v10M16-4v9" />
+          <circle cx="19" cy="10" r="2" />
+        </g>
+      ))}
+    </g>
+    <g transform="translate(437 65)">
+      <path fill="var(--lavender)" d="M-11 7L-24-4L-10-1Q0-23 11-8L19-5L11-3Q11 12-11 7Z"/>
+      <path d="M6-7h1M-5 8l-2 7M1 8v7M-10 0Q-4 7 1 0"/>
+    </g>
+    <text x="407" y="184">
+      photos
+    </text>
+  </a>
+  <a href="/writing/questions" transform="translate(-22 19)" data-spot="questions" style="--paint:#a1c96d">
+    <rect
+      x="40"
+      y="181"
+      width="158"
+      height="136"
+      fill="transparent"
+      stroke="none"
+    />
+    <g filter="url(#pencilLines)">
+      <use href="#shoot" transform="translate(74 249) scale(.7)" />
+      <use
+        href="#shoot"
+        transform="translate(126 240) rotate(-8) scale(1.18)"
+      />
+      <use href="#shoot" transform="translate(164 258) scale(.55)" />
+    </g>
+    <path d="M78 217q-5-4 0-9c12-10-12-18-12-6m12 21v1" stroke-width="3"/>
+    <text x="119" y="301">
+      questions
+    </text>
+  </a>
+  <a href="/writing/quotes" transform="translate(-56 22)" data-spot="quotes" style="--paint:#edbd68">
+    <rect
+      x="235"
+      y="188"
+      width="165"
+      height="132"
+      fill="transparent"
+      stroke="none"
+    />
+    <g filter="url(#pencilLines)">
+      {[
+        [262, 277],
+        [302, 253],
+        [281, 229],
+        [316, 208],
+        [350, 221],
+      ].map(([x, y], i) => (
+        <g
+          transform={
+            "translate(" + x + " " + y + ") rotate(" + (i % 2 ? 12 : -14) + ")"
+          }
+        >
+          <path
+            class="wash"
+            d="M-20 1Q-21-12-4-11Q20-13 20 2Q17 11 0 10Q-19 10-20 1Z"
+          />
+          <path d="M-15 5Q-1 10 12 4" />
+        </g>
+      ))}
+    </g>
+    <g transform="translate(313 188)">
+      <path d="M-16 9Q-8 5 9 4Q14-10 20-2Q23 7 10 10H-16Z" fill="var(--paper)"/>
+      <path fill="var(--lavender)" d="M-9 5C-19-17 16-20 8 5Z"/>
+      <path d="M4 2Q7-8-3-6Q-9-2-3 1L-1-2M14-5l-1-6M19-4l4-6"/>
+    </g>
+    <text x="311" y="308">
+      quotes
+    </text>
+  </a>
+  <a href="/writing/inspiration" data-spot="inspiration" style="--paint:var(--lavender)">
+    <rect x="348" y="206" width="168" height="150" fill="transparent" stroke="none"/>
+    <g transform="translate(430 282) rotate(-8)" filter="url(#pencilLines)">
+      <path fill="var(--lavender)" d="M-57-26Q-22-32 0-15Q25-31 56-26V29Q22 24 0 39Q-22 24-57 29Z"/>
+      <path class="wash" d="M-50-35Q-24-36 0-20Q16-35 49-34V20Q17 20 0 32Q-22 18-50 20Z"/>
+      <path d="M0-20V32M-41-22Q-26-21-11-13M-41-12Q-25-11-11-3M-41-2L-19 4M10-12Q24-21 39-21M10-2L39-11M10 7L27 2"/>
+      <path fill="var(--poppy)" d="M23 9L31 7V35L26 31L22 37Z"/>
+    </g>
+    <use href="#spark" transform="translate(423 231) rotate(12)"/>
+    <use href="#spark" transform="translate(452 219) scale(.6)"/>
+    <path d="M401 233l-7-8m46 13 6-5m-36-14-1-4"/>
+    <text x="430" y="344">inspiration</text>
+  </a>
+</svg>
+<script>
+  document.addEventListener("astro:page-load", () => {
+  for (const link of document.querySelectorAll<SVGAElement>("[data-spot]")) {
+    const key = "garden:" + link.dataset.spot;
+    try {
+      if (localStorage.getItem(key)) link.classList.add("visited");
+    } catch {}
+    link.addEventListener("click", () => {
+      link.classList.add("visited");
+      try {
+        localStorage.setItem(key, "yes");
+      } catch {}
+    });
+  }
+  });
+</script>

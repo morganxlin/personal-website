@@ -1,0 +1,26 @@
+[
+  {
+    "sample": true,
+    "file": "1.svg",
+    "alt": "A winding path",
+    "caption": "the walk home"
+  },
+  {
+    "sample": true,
+    "file": "2.svg",
+    "alt": "A wooden table",
+    "caption": "a good table"
+  },
+  {
+    "sample": true,
+    "file": "3.svg",
+    "alt": "A flower",
+    "caption": "someone's garden"
+  },
+  {
+    "sample": true,
+    "file": "4.svg",
+    "alt": "A low sun",
+    "caption": "the last warm day"
+  }
+]

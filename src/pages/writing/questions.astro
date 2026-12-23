@@ -1,0 +1,11 @@
+---
+import Page from "../../layouts/Page.astro";
+import questions from "../../data/questions.json";
+---
+
+<Page title="questions">
+  <h1>questions</h1>
+  {questions.map((q) => (
+    <p>{q.url ? <a href={q.url}>{q.text}</a> : q.text}</p>
+  ))}
+</Page>

@@ -1,0 +1,18 @@
+---
+import { getCollection } from "astro:content";
+import DateLine from "./DateLine.astro";
+const { kind } = Astro.props;
+const entries = (await getCollection(kind, (entry) => !entry.data.draft)).sort(
+  (a, b) => +b.data.date - +a.data.date,
+);
+const base = kind === "essays" ? "/writing/" : "/writing/poems/";
+---
+{entries.map((entry) => (
+  <a class="entry" href={base + entry.id}>
+    <div>
+      <strong>{entry.data.title}</strong>
+      {entry.data.summary && <p>{entry.data.summary}</p>}
+    </div>
+    <div class="entry-date"><DateLine {entry}/></div>
+  </a>
+))}

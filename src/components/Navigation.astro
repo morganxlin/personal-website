@@ -1,0 +1,79 @@
+<div class="masthead" transition:persist="garden-toolbar">
+  <a class="mark" href="/" aria-label="ML home">
+    <svg viewBox="0 0 108 76" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <!-- Interlaced M and L, with a trailing sprig. -->
+      <path stroke-width="2" d="M9 33C-1 27 18 7 26 14C33 20 13 66 7 58C2 52 27 24 35 15L33 53Q39 39 59 11C47 42 43 63 57 51"/>
+      <path fill="currentColor" stroke="none" d="M34 15Q29 32 30 56L34 53Q33 38 36 14ZM57 13Q37 52 48 56L54 55Q44 53 60 10Z"/>
+      <path stroke-width="2" d="M52 36C85 42 97 4 82 8C67 12 73 62 54 61C45 60 51 48 65 53C82 58 93 69 101 53"/>
+      <path fill="currentColor" stroke="none" d="M82 7C61 14 75 45 56 60Q69 58 73 35Q76 11 82 7"/>
+      <path stroke-width="1.3" d="M6 68Q26 56 69 66M80 55Q86 50 91 38"/>
+      <path fill="var(--sage)" d="M83 52Q87 41 80 38Q76 46 83 52ZM87 48Q95 39 102 44Q98 51 87 48Z"/>
+      <path fill="var(--blush)" d="M90 34C82 26 92 22 94 30C100 21 105 31 97 34C106 38 96 44 93 37C89 45 81 37 90 34Z"/>
+      <circle cx="93" cy="34" r="2.5" fill="var(--butter)"/>
+    </svg>
+  </a>
+  <div class="tools" role="group" aria-label="Garden tools">
+    <button hidden id="wand" aria-label="Sprinkle pixie dust" title="Sprinkle pixie dust">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="var(--lavender)" d="M8 43L5 40L28 16L32 19Z"/>
+        <path fill="var(--butter)" d="M32 4L35 12L44 14L37 20L38 28L30 24L22 28L24 18L18 12L28 12Z"/>
+        <path d="M10 12v9m-4-4h8M36 33v8m-4-4h8M19 31l-3-3M13 8l-2-3"/>
+      </svg>
+    </button>
+    <button hidden id="music" aria-label="Play classical music" aria-pressed="false" title="Play classical music">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M17 34L16 12L38 6L39 29M17 18L38 12" />
+        <path fill="var(--blush)" d="M17 33C14 26 1 33 5 39C9 44 19 40 17 33ZM39 28C36 21 23 28 27 34C31 39 41 35 39 28Z"/>
+        <path fill="var(--sage)" d="M16 12L38 6V12L17 18Z"/>
+        <path class="sound" d="M7 10Q1 16 6 22M11 13Q8 16 10 19"/>
+      </svg>
+    </button>
+    <button hidden id="butterflies" aria-label="Release butterflies" title="Release butterflies">
+      <svg viewBox="0 0 48 44" aria-hidden="true">
+        <g class="wings">
+          {[1,-1].map(side => (
+            <g transform={side === 1 ? undefined : "translate(48 0) scale(-1 1)"}>
+              <path fill="var(--wing, var(--lavender))" d="M24 24C17 5 2 2 3 15Q4 25 14 26C3 35 19 47 24 27Z"/>
+              <path fill="var(--blush)" d="M23 25Q17 22 14 26C3 35 19 47 23 27Z"/>
+              <path fill="#fff7e4" stroke="none" d="M12 19C3 13 12 10 13 15C17 11 20 18 12 19Z"/>
+              <circle cx="16" cy="31" r="2" fill="#fff7e4" stroke="none"/>
+            </g>
+          ))}
+        </g>
+        <path d="M24 32V19Q24 12 19 10M24 19Q24 12 29 10"/>
+        <circle cx="24" cy="20" r="2.6" fill="var(--butter)"/>
+      </svg>
+    </button>
+  <details class="site-menu">
+    <summary aria-label="Navigation menu">
+      <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path fill="var(--lavender)" d="M33 38L39 32Q47 39 56 51Q56 57 51 56Z"/>
+        <path d="M34 36L33 39L38 42L42 37L38 33M39 41L51 53M45 43L48 46M51 49L53 51"/>
+        <path fill="var(--paper)" d="M22 5C46 2 50 39 25 42C1 45-4 9 22 5Z"/>
+        <path d="M15 7C32-2 50 20 38 34M8 30Q12 42 26 42" stroke-width="1"/>
+        <path fill="var(--sky)" fill-opacity=".34" d="M22 9C42 7 44 36 24 38C5 40 2 11 22 9Z"/>
+        <path d="M13 23Q13 17 20 14M24 14L25 14M30 32L34 27" stroke-width="1.5"/>
+      </svg>
+    </summary>
+    <nav aria-label="Main">
+      <a href="/">home</a>
+      <a href="/writing">thoughts</a>
+    </nav>
+  </details>
+  </div>
+</div>
+
+<script>
+  import "../garden-tools";
+  const menu = document.querySelector<HTMLDetailsElement>(".site-menu")!;
+  document.addEventListener("astro:before-swap", () => { menu.open = false; });
+  document.addEventListener("keydown", event => {
+    if (menu.open && event.key === "Escape") {
+      menu.open = false;
+      menu.querySelector("summary")!.focus();
+    }
+  });
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target as Node)) menu.open = false;
+  });
+</script>

@@ -1,0 +1,16 @@
+[
+  {
+    "sample": true,
+    "title": "How Students Ask for Help",
+    "year": "2026",
+    "description": "A study of when and why people reach out.",
+    "note": "I [ran interviews / analyzed data] with [mentor or lab]. We found [one plain sentence].",
+    "links": {
+      "GitHub": "https://example.com",
+      "read the paper": "https://example.com",
+      "see the poster": "https://example.com"
+    },
+    "image": "/images/research.svg",
+    "alt": "Speech bubbles containing a question and a reply"
+  }
+]

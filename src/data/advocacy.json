@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Little League Coding",
+    "year": "Present",
+    "description": "Planting seeds of curiosity",
+    "note": "I founded Little League Coding in 2020, hoping to bring a little connection and creativity into children's lives during the pandemic. What began as a Scratch class on Zoom with 50 students has blossomed into a nonprofit reaching over 1,500 young learners, with seven student-led chapters bringing free, hands-on STEM experiences to under-resourced schools.",
+    "inlineLinks": {
+      "Little League Coding": "https://www.littleleaguecoding.com/"
+    }
+  },
+  {
+    "title": "Girls Write Now — I.V. Tech Committee",
+    "year": "Present",
+    "description": "Exploring the intersections of storytelling and tech",
+    "note": "I started as a Girls Write Now mentee in 2021, exploring my love for writing and storytelling. Today, as a member of the I.V. Tech Committee, I help shape initiatives that weave responsible technology into creative expression and contribute to the development of an AI Bill of Rights that centers writers, their voices, and their creative agency.",
+    "inlineLinks": {
+      "Girls Write Now": "https://girlswritenow.org/",
+      "I.V. Tech Committee": "https://girlswritenow.org/iv-tech/"
+    }
+  },
+  {
+    "title": "GirlCon",
+    "year": "2021–2025",
+    "description": "Empowering young women in tech",
+    "note": "I joined GirlCon in 2021 and have since grown alongside the organization, from being part of the CORE team to serving as Senior Vice President and now on the Board of Directors. I've loved bringing together speakers, industry partners, and young women from around the world to explore the little intersections between technology and virtually every other passion.",
+    "inlineLinks": {
+      "GirlCon": "https://girlcon.org/"
+    }
+  },
+  {
+    "title": "UNICEF USA",
+    "year": "2024–2025",
+    "description": "Turning compassion into action for every child",
+    "note": "As 1 of 10 selected youth representatives, I visited northeast schools to introduce students to the SDG and children's rights, hoping to help them see how their voices could make a difference. My advocacy also brought me to the United Nations, where I spoke on mental health and psychosocial well-being, calling for greater support and funding for children and mothers.",
+    "inlineLinks": {
+      "United Nations": "https://webtv.un.org/en/asset/k1p/k1pm9qv9j7",
+      "spoke on mental health and psychosocial well-being": "https://cdnapisec.kaltura.com/p/2503451/embedPlaykitJs/uiconf_id/49754663?iframeembed=true&entry_id=1_pm9qv9j7&config%5Bplayback%5D=%7B%22startTime%22%3A3682%2C%22audioLanguage%22%3A%22en%22%7D"
+    }
+  }
+]

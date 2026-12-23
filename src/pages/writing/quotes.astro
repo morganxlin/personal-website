@@ -1,0 +1,44 @@
+---
+import Page from "../../layouts/Page.astro";
+import quotes from "../../data/quotes.json";
+---
+
+<Page title="quotes">
+  <h1>quotes</h1>
+  {quotes.map(({ text, author, source, url }) => (
+    <figure>
+      <blockquote cite={url || undefined}>“{text}”</blockquote>
+      <figcaption>
+        — {author}{source && <>, <cite>{url ? <a href={url}>{source}</a> : source}</cite></>}
+      </figcaption>
+    </figure>
+  ))}
+</Page>
+
+<style>
+  figure {
+    max-width: 700px;
+    margin: 0;
+    padding: 1.65rem 0;
+  }
+  figure + figure {
+    border-top: 1px dotted var(--sage);
+  }
+  blockquote {
+    margin: 0;
+    font: clamp(1.3rem, 2.5vw, 1.5rem)/1.42 var(--reading);
+    white-space: pre-line;
+  }
+  figcaption {
+    margin-top: 0.75rem;
+    color: var(--leaf);
+    font: 0.83rem/1.65 var(--typed);
+  }
+  cite {
+    font-style: normal;
+  }
+  a:hover, a:focus-visible {
+    color: var(--periwinkle);
+    text-decoration-style: wavy;
+  }
+</style>

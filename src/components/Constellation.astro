@@ -1,0 +1,51 @@
+---
+import interests from "../data/curiosities.json";
+---
+<div class="sky-frame">
+  <svg class="sky-symbols" aria-hidden="true" width="0" height="0">
+    <defs>
+      <g id="north-star" stroke-linejoin="round">
+        <path fill="var(--butter)" opacity=".72" d="M13 1Q16 10 25 13Q16 15 12 25Q11 16 2 13Q11 11 13 1"/>
+        <path stroke="#796442" stroke-width="1.35" fill="none" d="M12 1Q15 10 24 12Q15 15 12 24Q10 15 1 12Q10 10 12 1Z"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="sky-band above" role="group" aria-label="Curiosities">
+    <svg class="threads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M16 53Q26 14 49 12Q72 10 85 66Q95 76 97 100"/>
+    </svg>
+    <svg class="moon" viewBox="0 0 64 55" aria-hidden="true">
+      <path fill="#e9d69d" d="M33 3Q14 30 45 41C3 54 0 4 33 3"/>
+      <path fill="none" stroke="#85734e" stroke-width="1.5" d="M31 3C15 23 30 39 44 40C10 57-4 7 31 3Z"/>
+      <path fill="var(--lavender)" stroke="#78658b" d="M48 6Q49 13 55 14Q49 15 48 22Q47 15 41 14Q47 13 48 6Z"/>
+      <circle cx="59" cy="29" r="1.8" fill="#b29a5b"/>
+    </svg>
+    {interests.above.map(label => <span class="curiosity">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><use href="#north-star"/></svg>
+      <span>{label}</span>
+    </span>)}
+  </div>
+  <div class="sky-copy">
+    <slot/>
+    <svg class="threads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M97 0Q102 54 96 100"/>
+    </svg>
+    <svg class="planet" viewBox="0 0 58 44" aria-hidden="true">
+      <g transform="rotate(-24 29 22)" stroke="#796a80" stroke-width="1.3" fill="none">
+        <circle cx="29" cy="22" r="15" fill="var(--paper)"/>
+        <path fill="var(--lavender)" opacity=".74" stroke="none" d="M14 22C13 2 44 4 45 21Q43 37 28 38Q15 37 14 22"/>
+        <path d="M14 18C-27 29 83 31 44 18M22 13Q26 10 30 11M32 33l5-3"/>
+      </g>
+      <circle cx="7" cy="9" r="2" fill="#b29a5b"/>
+    </svg>
+  </div>
+  <div class="sky-band below" role="group" aria-label="More curiosities">
+    <svg class="threads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M96 0Q92 10 74 11L26 23L17 62L66 74L74 11"/>
+    </svg>
+    {interests.below.map(label => <span class="curiosity">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><use href="#north-star"/></svg>
+      <span>{label}</span>
+    </span>)}
+  </div>
+</div>

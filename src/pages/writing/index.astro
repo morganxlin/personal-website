@@ -1,0 +1,18 @@
+---
+import Garden from "../../components/Garden.astro";
+import Page from "../../layouts/Page.astro";
+import ReadingList from "../../components/ReadingList.astro";
+---
+<Page title="Thoughts">
+  <div class="writing-intro">
+    <div>
+      <h1>Thoughts</h1>
+      <!-- sample: true -->
+      <p>Essays, poems, and questions I haven't answered. Some of it is still growing.</p>
+    </div>
+    <Garden />
+  </div>
+  <div id="essays" role="region" aria-label="Essay feed">
+    <ReadingList kind="essays" />
+  </div>
+</Page>

@@ -1,0 +1,46 @@
+---
+import { getCollection, render } from "astro:content";
+import { readFile } from "node:fs/promises";
+import profile from "../../data/profile.json";
+import Page from "../../layouts/Page.astro";
+import DateLine from "../../components/DateLine.astro";
+export async function getStaticPaths() {
+  const essays = await getCollection("essays");
+  const poems = await getCollection("poems");
+  return [...essays, ...poems]
+    .filter((entry) => !entry.data.draft)
+    .map((entry) => ({
+      params: {
+        slug: (entry.collection === "poems" ? "poems/" : "") + entry.id,
+      },
+      props: { entry },
+    }));
+}
+const { entry } = Astro.props;
+const { title, margin, related } = entry.data;
+const isEssay = entry.collection === "essays";
+const Content = isEssay ? (await render(entry)).Content : null;
+// Astro trims entry.body, which would remove first-line indentation.
+const verse = isEssay ? "" : (await readFile(entry.filePath, "utf8"))
+  .replace(/\r\n/g, "\n")
+  .replace(/^\uFEFF?---[ \t]*\n[\s\S]*?\n---[ \t]*\n/, "")
+  .replace(/^\n+|\n+$/g, "");
+---
+
+<Page {title}>
+  <div class:list={["reading", { essay: isEssay, "full-poem": !isEssay && !margin }]}>
+    <h1>{title}</h1>
+    <div class="byline">
+      <a href="/#about">{profile.name}</a>
+      <DateLine {entry} />
+    </div>
+    <article>{Content ? <Content /> : <pre class="poem">{verse}</pre>}</article>
+    {margin && <aside>{margin}</aside>}
+    <nav aria-label="More writing">
+      <a href={isEssay ? "/writing#essays" : "/writing/poems"}>
+        ← {isEssay ? "all essays" : "all poems"}
+      </a>
+      {related.map(link => <a href={link.url}>{link.title}</a>)}
+    </nav>
+  </div>
+</Page>

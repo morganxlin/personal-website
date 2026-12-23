@@ -1,0 +1,25 @@
+---
+import { ClientRouter } from "astro:transitions";
+import Margins from "../components/Margins.astro";
+import "../styles/global.css";
+import Navigation from "../components/Navigation.astro";
+import profile from "../data/profile.json";
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <ClientRouter />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? title+' · '+profile.name : profile.name}</title>
+  </head>
+  <body transition:animate="none">
+    <Navigation />
+    <main>
+      <slot />
+    </main>
+    <Margins />
+  </body>
+</html>
