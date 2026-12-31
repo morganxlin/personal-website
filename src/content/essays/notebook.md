@@ -4,7 +4,7 @@ title: "Valedictory Address"
 date: "2025-05-20"
 draft: false
 summary: "this one had me shaking in my boots, but i am proud of how it turned out."
-related: [{"title": "the poem Return Key", "url": "/writing/poems/return-key"}]
+related: [{"title": "A Wanderer's Elegy", "url": "/writing/poems/a-wanderers-elegy"}]
 ---
 
 Father Peter Martyr, Sister Martha, Sister Christine, Ms. Ajaka, Mrs. Loayza-Marcelo, faculty, family, friends and distinguished members of the Saint Vincent Ferrer graduating class of 2025. Hello everyone, I am truly honored to stand before you as the valedictorian of the Class of 2025.
