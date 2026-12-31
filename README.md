@@ -11,6 +11,18 @@ npm run dev
 
 Open the local address the terminal prints. Keep the terminal running. Save with **Command + S** to see changes. Press Control + C in the terminal to stop the preview. Editing locally does not publish changes.
 
+## Publish changes from VS Code
+
+Save your files, open a terminal in **personal-website**, and run
+
+```sh
+npm run push
+```
+
+Review the file list and diff. Type a commit message and press Return, or press Return for `Update website`. Press Control + C at the prompt to cancel. This includes all saved, non-ignored changes in this repository, including new files and deletions.
+
+The command builds the site, commits the reviewed changes, then pushes to GitHub. If the push fails after the commit, run the same command again to retry. Vercel builds from `main`. Check [deployment progress](https://vercel.com/ryanmarklin-7880/portfolio/deployments) and [the live site](https://morganlin.vercel.app).
+
 ## Start with the homepage
 
 1. Open [profile.json](src/data/profile.json). Change the words inside the quotes after `name`, `intro` and `second`. Keep the commas and double quotes. The name also appears on essays and in the note greeting.

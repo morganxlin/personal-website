@@ -6,6 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "push": "sh scripts/push.sh",
     "samples": "node scripts/samples.mjs"
   },
   "repository": {
