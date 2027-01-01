@@ -6,23 +6,26 @@ import { album } from "../album";
 
 <Page title="photos">
   <div class="intro">
-    <h1>photos
-      <svg aria-hidden="true" viewBox="0 0 88 65" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7">
-        <g transform="rotate(9 40 34)">
-          <path d="M21 21C-5 30 7 59 20 46M19 23C0 31 8 52 20 44"/>
-          <path fill="var(--blush)" d="M22 19v-5h10v5"/>
-          <path fill="var(--parchment)" d="M18 21Q18 18 22 18h13l4-7h15l5 7h8q5 0 5 5l-1 25q0 4-4 4l-46 1q-4 0-4-5Z"/>
-          <path fill="var(--sage)" d="M18 28h53v17l-54 1Z"/>
-          <circle cx="46" cy="35" r="15" fill="var(--paper)"/>
-          <circle cx="46" cy="35" r="11" fill="var(--sky)"/>
-          <path d="M39 34q1-6 7-6M42 15h9" />
-          <circle cx="50" cy="39" r="2.3" fill="white" stroke="none"/>
-          <path fill="var(--lavender)" d="M60 21h7v4h-7Z"/>
-        </g>
-        <path fill="var(--butter)" d="M72 3q1 9 8 9-7 1-8 9-1-8-8-9 7-1 8-9Z"/>
-        <path d="M81 21h6m-3-3v6M14 7l5 5m-13 3 7 2"/>
-      </svg>
-    </h1>
+    <div class="photo-heading">
+      <h1><button type="button" aria-describedby="camera-note">photos
+        <svg aria-hidden="true" viewBox="0 0 88 65" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7">
+          <g transform="rotate(9 40 34)">
+            <path d="M21 21C-5 30 7 59 20 46M19 23C0 31 8 52 20 44"/>
+            <path fill="var(--blush)" d="M22 19v-5h10v5"/>
+            <path fill="var(--parchment)" d="M18 21Q18 18 22 18h13l4-7h15l5 7h8q5 0 5 5l-1 25q0 4-4 4l-46 1q-4 0-4-5Z"/>
+            <path fill="var(--sage)" d="M18 28h53v17l-54 1Z"/>
+            <circle cx="46" cy="35" r="15" fill="var(--paper)"/>
+            <circle cx="46" cy="35" r="11" fill="var(--sky)"/>
+            <path d="M39 34q1-6 7-6M42 15h9" />
+            <circle cx="50" cy="39" r="2.3" fill="white" stroke="none"/>
+            <path fill="var(--lavender)" d="M60 21h7v4h-7Z"/>
+          </g>
+          <path fill="var(--butter)" d="M72 3q1 9 8 9-7 1-8 9-1-8-8-9 7-1 8-9Z"/>
+          <path d="M81 21h6m-3-3v6M14 7l5 5m-13 3 7 2"/>
+        </svg>
+      </button></h1>
+      <span id="camera-note" role="tooltip">shot on my canon powershot elph 300</span>
+    </div>
     <p>a glimpse into my life and the people, <a href="/travel">places</a>, and things i love</p>
   </div>
 
@@ -57,6 +60,25 @@ import { album } from "../album";
 </Page>
 
 <script>
+  document.addEventListener("astro:page-load", () => {
+    const trigger = document.querySelector<HTMLButtonElement>(".photo-heading button");
+    const note = document.getElementById("camera-note");
+    if (!trigger || !note) return;
+
+    let timer: number;
+    const hide = () => note.classList.remove("visible");
+    const reveal = () => {
+      window.clearTimeout(timer);
+      note.classList.add("visible");
+      timer = window.setTimeout(hide, 2400);
+    };
+    trigger.onpointerenter = event => { if (event.pointerType !== "touch") reveal(); };
+    trigger.onfocus = reveal;
+    trigger.onclick = reveal;
+    trigger.onblur = hide;
+    trigger.onkeydown = event => { if (event.key === "Escape") hide(); };
+  });
+
   // A new album mounts each time Astro navigates back to this page.
   class PhotoAlbum extends HTMLElement {
     connectedCallback() {
@@ -96,8 +118,36 @@ import { album } from "../album";
 
 <style>
   .intro { margin: 32px 0 44px; }
-  h1 { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
+  .photo-heading { position: relative; width: fit-content; margin-bottom: 12px; }
+  h1 { margin: 0; }
+  h1 button {
+    display: flex; gap: 16px; align-items: center;
+    padding: 0; background: none; font: inherit; letter-spacing: inherit;
+  }
   h1 svg { width: 68px; }
+  #camera-note {
+    position: absolute;
+    left: calc(100% + 14px);
+    top: 50%;
+    translate: 0 -50%;
+    width: max-content;
+    color: var(--periwinkle);
+    font: 13px/1.4 var(--typed);
+    pointer-events: none;
+    opacity: 0;
+  }
+  #camera-note::before { content: "✧ " / ""; }
+  #camera-note.visible { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    #camera-note { transform: translateY(4px); transition: opacity .22s, transform .22s; }
+    #camera-note.visible { transform: translateY(0); }
+  }
+  @media (max-width: 660px) {
+    #camera-note {
+      left: 0; top: auto; bottom: calc(100% + 3px); translate: none;
+      font-size: min(3.7vw, 13px);
+    }
+  }
   .intro a { color: var(--periwinkle); text-decoration: underline wavy 1.5px; }
   .intro a:hover { text-underline-offset: 5px; }
   photo-album { display: block; }
@@ -150,6 +200,6 @@ import { album } from "../album";
   .controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 52px; }
   .controls span { font-size: 13px; text-align: center; margin: auto; }
   button { color: inherit; font: 23px var(--typed); background: var(--paper); border: 0; cursor: pointer; min-width: 44px; min-height: 44px; }
-  button:hover { color: var(--periwinkle); }
+  dialog button:hover { color: var(--periwinkle); }
   .close { position: absolute; right: 12px; top: 12px; border-radius: 50%; }
 </style>
