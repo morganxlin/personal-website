@@ -1,0 +1,62 @@
+diff --git a/astro.config.mjs b/astro.config.mjs
+index a15d666..d72c27e 100644
+--- a/astro.config.mjs
++++ b/astro.config.mjs
+@@ -1,7 +1,12 @@
+ import { defineConfig } from "astro/config";
+ import { essayNotes } from "./src/footnotes.mjs";
+ import { inspirationNotes } from "./src/inspiration-notes.mjs";
++import { localBouquet } from "./scripts/local-bouquet.mjs";
+ 
+ export default defineConfig({
++  vite: {
++    plugins: [localBouquet],
++    server: { watch: { ignored: ["**/.local/**"] } },
++  },
+   markdown: { remarkPlugins: [essayNotes], rehypePlugins: [inspirationNotes] },
+ });
+diff --git a/src/components/Letter.astro b/src/components/Letter.astro
+index 6ac4e18..51191ff 100644
+--- a/src/components/Letter.astro
++++ b/src/components/Letter.astro
+@@ -1,5 +1,6 @@
+ ---
+ import Typewriter from "./Typewriter.astro";
++import Bouquet from "./Bouquet.astro";
+ import profile from "../data/profile.json";
+ // Set formEndpoint to your Formspree URL for direct delivery.
+ const { name, email, formEndpoint } = profile;
+@@ -27,6 +28,7 @@ const { name, email, formEndpoint } = profile;
+       </p>
+     </div>
+   </form>
++  <Bouquet />
+ </section>
+ <script>
+   document.addEventListener("astro:page-load", () => {
+diff --git a/src/styles/global.css b/src/styles/global.css
+index 4975063..6bc92ce 100644
+--- a/src/styles/global.css
++++ b/src/styles/global.css
+@@ -426,6 +426,21 @@ main > .desk {
+   display: block;
+   max-width: 256px;
+ }
++main > .desk:has(flower-jar) {
++  max-width: 920px;
++  grid-template-columns: 1fr min(45%, 384px) 1fr;
++  gap: 16px;
++}
++@media (max-width: 840px) {
++  main > .desk:has(flower-jar) {
++    display: grid;
++    max-width: 430px;
++    grid-template-columns: 1fr 1fr;
++    gap: 14px 4px;
++  }
++  .desk:has(flower-jar) .drawing { width: 100%; margin: auto; }
++  .desk:has(flower-jar) form { grid-column: 1 / -1; grid-row: 2; }
++}
+ .pressed ellipse {
+   fill: var(--butter);
+ }
