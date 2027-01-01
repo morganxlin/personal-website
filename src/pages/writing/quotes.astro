@@ -5,6 +5,7 @@ import quotes from "../../data/quotes.json";
 
 <Page title="quotes">
   <h1>quotes</h1>
+  <p>some well-known tidbits &amp; unsung thoughts that struck a chord with me</p>
   {quotes.map(({ text, author, source, url }) => (
     <figure>
       <blockquote cite={url || undefined}>“{text}”</blockquote>

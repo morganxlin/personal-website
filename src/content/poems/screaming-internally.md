@@ -3,7 +3,9 @@ sample: true
 title: "screaming internally"
 date: "2024-08-29"
 draft: false
-margin: ""
+publication: |
+award: |
+margin: "was a bit miffed about one thing or another during dinner"
 related: []
 ---
 

@@ -3,6 +3,9 @@ sample: true
 title: "Asante"
 date: "2024-07-16"
 draft: false
+publication: |
+award: |
+  scholastic gold key
 margin: ""
 related: []
 ---
@@ -10,7 +13,7 @@ related: []
 Trails of petroleum follow my footsteps, thick particles of sweet smelling smoke
 sellers with deceptive smiles
 beads of sweat line their forehead, carry rows of bejeweled shoes
-restless streets with scattered sokos
+restless streets with scattered sokos[^1]
 
 bountiful groves of spicy cinnamon tantalize every part of my tongue
 fill me with the pungent scent of nutmeg 
@@ -25,7 +28,7 @@ pockets of spice, aroma of sage cardamom and burnt masala wafting through the at
 now,
 the hilltop from my view is a dilapidated church
 with tormented slabs and weatherbeaten walls
-ornate petals arranged in rows upon rows on Indian sycamore doors
+ornate petals arranged in rows upon rows on sycamore doors
 pelican-beaked bullets protruding from each gold encrusted flower
 
 the tiny houses with pale yellow,
@@ -41,5 +44,8 @@ we laugh, we sing, and we complain about our feet
 even though the people passing by have walked farther
 without stopping
 
-Africa is a breathtaking beauty.
-Asante
+Tanzania is a breathtaking beauty.
+Asante[^2]
+
+[^1]: soko means “market” in Swahili.
+[^2]: asante means “thank you” in Swahili.

@@ -3,6 +3,9 @@ sample: true
 title: "Ode to wiping the tears off my face"
 date: "2024-10-24"
 draft: false
+publication: |
+award: |
+  scholastic honorable mention
 margin: ""
 related: []
 ---

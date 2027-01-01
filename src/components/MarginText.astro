@@ -1,0 +1,19 @@
+---
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+// Only turn Markdown links into elements. Keep all other text literal.
+const links = /\[([^\]\n]+)\]\(((?:https?:\/\/|\/(?!\/)|#|mailto:)(?:[^\s()]|\([^\s()]*\))+)\)/gi;
+const parts = [];
+let start = 0;
+for (const match of text.matchAll(links)) {
+  const [link, label, href] = match;
+  parts.push({ before: text.slice(start, match.index), label, href });
+  start = match.index + link.length;
+}
+---
+{parts.map(({ before, label, href }) => (
+  <>{before}<a href={href}>{label}</a></>
+))}{text.slice(start)}

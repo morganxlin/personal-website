@@ -4,6 +4,7 @@ import { glob } from "astro/loaders";
 const fields = z.object({
   title: z.string(),
   date: z.coerce.date(),
+  timestamp: z.string().trim().optional(),
   draft: z.boolean(),
   margin: z.string().optional(),
   related: z
@@ -18,6 +19,11 @@ export const collections = {
   }),
   poems: defineCollection({
     loader: glob({ base: "src/content/poems", pattern: "*.md" }),
-    schema: fields,
+    schema: fields.extend({
+      publication: z.string().trim().optional(),
+      publicationUrl: z.string().trim().optional(),
+      award: z.string().trim().optional(),
+      awardUrl: z.string().trim().optional(),
+    }),
   }),
 };

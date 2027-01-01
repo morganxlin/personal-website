@@ -1,0 +1,19 @@
+---
+import Footnotes from "./Footnotes.astro";
+import { createNotes } from "../footnotes.mjs";
+
+interface Props {
+  verse: string;
+  notes: string[];
+}
+
+const { verse, notes } = Astro.props;
+const { numbered, keepLine, splitReferences } = createNotes();
+const body = verse.split("\n").filter(keepLine).join("\n").replace(/\n+$/, "");
+const general = notes.filter(keepLine);
+const parts = splitReferences(body);
+---
+<pre class="poem">{parts.map(part => typeof part === "string" ? part : (
+  <sup><a class="poem-ref" id={part.id} href={`#note-${part.number}`} aria-label={`Footnote ${part.number}`}>{part.number}</a></sup>
+))}</pre>
+<Footnotes numbered={[...numbered]} {general} />

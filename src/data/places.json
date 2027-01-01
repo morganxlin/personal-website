@@ -1,0 +1,338 @@
+[
+  {
+    "name": "New York City, NY",
+    "home": true,
+    "notes": [
+      "waiting for the m9 in les, char siu baos & nypl runs after school in chinatown, bike rides down the promenade in bk"
+    ]
+  },
+  {
+    "name": "Ithaca, NY",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Villanova, PA",
+    "home": true,
+    "notes": [
+      "ppl should look up at the sky and appreciate it more"
+    ]
+  },
+  {
+    "name": "Wayne, PA",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Victoria, Canada",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Montreal, Canada",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Toronto, Canada",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Vancouver, Canada",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Boston, MA",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Cancún, Mexico",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Riviera Maya, Mexico",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Tulum, Mexico",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Playa del Carmen, Mexico",
+    "notes": [
+      ""
+    ]
+  },
+  {
+    "name": "Seattle, WA",
+    "notes": []
+  },
+  {
+    "name": "San Francisco, CA",
+    "notes": []
+  },
+  {
+    "name": "Oakland, CA",
+    "notes": []
+  },
+  {
+    "name": "Sacramento, CA",
+    "notes": []
+  },
+  {
+    "name": "Lake Tahoe, CA",
+    "notes": []
+  },
+  {
+    "name": "Myrtle Beach, SC",
+    "notes": []
+  },
+  {
+    "name": "Hilton Head Island, SC",
+    "notes": []
+  },
+  {
+    "name": "Cape Cod, MA",
+    "notes": []
+  },
+  {
+    "name": "Williamsburg, VA",
+    "notes": []
+  },
+  {
+    "name": "Savannah, GA",
+    "notes": []
+  },
+  {
+    "name": "Coney Island, NY",
+    "notes": []
+  },
+  {
+    "name": "Long Island, NY",
+    "notes": []
+  },
+  {
+    "name": "Cambridge, MA",
+    "notes": []
+  },
+  {
+    "name": "Chicago, IL",
+    "notes": []
+  },
+  {
+    "name": "Orlando, FL",
+    "notes": []
+  },
+  {
+    "name": "Zanzibar, Tanzania",
+    "notes": [
+      "Kiponda, Mbuzini, Mkunazini, Nungwi, Shangani"
+    ]
+  },
+  {
+    "name": "Arusha, Tanzania",
+    "notes": [
+      "Moshono, Mwanamtani, Ngorongoro, Nkaiti, Olbalbal"
+    ]
+  },
+  {
+    "name": "Serengeti National Park, Tanzania",
+    "notes": []
+  },
+  {
+    "name": "Kilindi, Tanzania",
+    "notes": []
+  },
+  {
+    "name": "Coxsackie, NY",
+    "notes": []
+  },
+  {
+    "name": "Tokyo, Japan",
+    "notes": [
+      "Chūō City, Shibuya, Shinjuku"
+    ]
+  },
+  {
+    "name": "Kyoto, Japan",
+    "notes": [
+      "Arashiyama, Higashiyama, Kimukatsu"
+    ]
+  },
+  {
+    "name": "Osaka, Japan",
+    "notes": [
+      "Shitennō-ji"
+    ]
+  },
+  {
+    "name": "Nara, Japan",
+    "notes": []
+  },
+  {
+    "name": "Reykjavík, Iceland",
+    "notes": []
+  },
+  {
+    "name": "Claremont, CA",
+    "notes": []
+  },
+  {
+    "name": "Fuzhou, China",
+    "notes": []
+  },
+  {
+    "name": "New Orleans, LA",
+    "notes": []
+  },
+  {
+    "name": "Cangrejo Arriba, Puerto Rico",
+    "notes": []
+  },
+  {
+    "name": "San Juan, Puerto Rico",
+    "notes": []
+  },
+  {
+    "name": "Bangkok, Thailand",
+    "notes": [
+      "Grand Palace, Jim Thompson House, Khao San Road, Wat Arun, Wat Pho"
+    ]
+  },
+  {
+    "name": "Ayutthaya, Thailand",
+    "notes": [
+      "Bang Pa-In Royal Palace, Wat Chaiwatthanaram, Wat Mahathat"
+    ]
+  },
+  {
+    "name": "Krabi, Thailand",
+    "notes": [
+      "Ao Nang Beach, Chicken Island, Phra Nang Beach, Poda Island, Railay Beach, Wat Tham Sua"
+    ]
+  },
+  {
+    "name": "Chiang Mai, Thailand",
+    "notes": [
+      "Doi Suthep Temple, elephant sanctuary"
+    ]
+  },
+  {
+    "name": "Sorrento, Italy",
+    "notes": [
+      "I Giardini di Cataldo, Marina Grande, Via San Cesareo"
+    ]
+  },
+  {
+    "name": "Vico Equense, Italy",
+    "notes": []
+  },
+  {
+    "name": "Pompeii, Italy",
+    "notes": []
+  },
+  {
+    "name": "Mount Vesuvius, Italy",
+    "notes": []
+  },
+  {
+    "name": "Procida, Italy",
+    "notes": [
+      "Marina Corricella, Terra Murata"
+    ]
+  },
+  {
+    "name": "Positano, Italy",
+    "notes": [
+      "Church of Santa Maria Assunta"
+    ]
+  },
+  {
+    "name": "Capri, Italy",
+    "notes": [
+      "Faraglioni Rocks, Piazzetta"
+    ]
+  },
+  {
+    "name": "Anacapri, Italy",
+    "notes": [
+      "Mount Solaro"
+    ]
+  },
+  {
+    "name": "Ravello, Italy",
+    "notes": [
+      "Terrace of Infinity, Villa Cimbrone"
+    ]
+  },
+  {
+    "name": "Amalfi, Italy",
+    "notes": [
+      "Cloister of Paradise, Duomo di Amalfi"
+    ]
+  },
+  {
+    "name": "Furore, Italy",
+    "notes": [
+      "Fiordo di Furore"
+    ]
+  },
+  {
+    "name": "Sintra, Portugal",
+    "notes": []
+  },
+  {
+    "name": "Nazaré, Portugal",
+    "notes": []
+  },
+  {
+    "name": "Cascais, Portugal",
+    "notes": []
+  },
+  {
+    "name": "Lisboa, Portugal",
+    "notes": [
+      "Belém, Castelo de São Jorge"
+    ]
+  },
+  {
+    "name": "Almada, Portugal",
+    "notes": []
+  },
+  {
+    "name": "Fátima, Portugal",
+    "notes": []
+  },
+  {
+    "name": "Óbidos, Portugal",
+    "notes": []
+  },
+  {
+    "name": "North Tenerife, Spain",
+    "notes": [
+      "Almáciga, Anaga Rural Park, Calle Castillo, La Laguna Cathedral, Las Mercedes Forest, Masca, Pico del Inglés, Playa de Las Teresitas, Plaza de España, Plaza del Adelantado, San Cristóbal de La Laguna, Santa Cruz de Tenerife, Teno Mountains"
+    ]
+  },
+  {
+    "name": "South Tenerife, Spain",
+    "notes": [
+      "Boca Tauce, Chío, Las Cañadas del Teide, Llano de Ucanca, Mount Teide, Roques de García, Santiago del Teide, Teide National Park, Vilaflor"
+    ]
+  }
+]

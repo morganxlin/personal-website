@@ -1,11 +1,53 @@
 ---
 import Page from "../../layouts/Page.astro";
+import MarginText from "../../components/MarginText.astro";
+import ExpandableNotes from "../../components/ExpandableNotes.astro";
 import questions from "../../data/questions.json";
+
+interface Question {
+  text: string;
+  timestamp?: string;
+  url?: string;
+  notes?: string[];
+}
 ---
 
 <Page title="questions">
   <h1>questions</h1>
-  {questions.map((q) => (
-    <p>{q.url ? <a href={q.url}>{q.text}</a> : q.text}</p>
-  ))}
+  <ol>
+    {questions.map(({ text, timestamp, url, notes = [] }: Question) => (
+      <li>
+        {url ? <a href={url}>{text}</a> : <MarginText {text} />}
+        {timestamp?.trim() && <small>{timestamp}</small>}
+        <ExpandableNotes {notes} />
+      </li>
+    ))}
+  </ol>
 </Page>
+
+<style>
+  ol {
+    max-width: 720px;
+    padding-left: 1.7rem;
+  }
+  li {
+    padding: 1.25rem 0 1.25rem 0.4rem;
+    font: clamp(1.3rem, 2.5vw, 1.5rem)/1.42 var(--reading);
+  }
+  li + li {
+    border-top: 1px dotted var(--sage);
+  }
+  li::marker {
+    color: var(--leaf);
+    font: 13px var(--typed);
+  }
+  small {
+    display: block;
+    margin-top: 0.4rem;
+    color: #706e6b;
+    font: 13px/1.65 var(--typed);
+  }
+  li :global(a:is(:hover, :focus-visible)) {
+    text-decoration-style: wavy;
+  }
+</style>

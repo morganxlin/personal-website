@@ -1,26 +1,8 @@
 [
-  {
-    "sample": true,
-    "file": "1.svg",
-    "alt": "A winding path",
-    "caption": "the walk home"
-  },
-  {
-    "sample": true,
-    "file": "2.svg",
-    "alt": "A wooden table",
-    "caption": "a good table"
-  },
-  {
-    "sample": true,
-    "file": "3.svg",
-    "alt": "A flower",
-    "caption": "someone's garden"
-  },
-  {
-    "sample": true,
-    "file": "4.svg",
-    "alt": "A low sun",
-    "caption": "the last warm day"
-  }
+  { "sample": true, "file": "walk.svg", "alt": "A winding path to a cottage", "caption": "the walk home" },
+  { "sample": true, "file": "table.svg", "alt": "An open book, tea and cherries on a gingham tablecloth", "caption": "a good table" },
+  { "sample": true, "file": "garden.svg", "alt": "A patch of pastel flowers", "caption": "someone’s garden" },
+  { "sample": true, "file": "sun.svg", "alt": "A sailboat at sunset", "caption": "the last warm day" },
+  { "sample": true, "file": "window.svg", "alt": "A cat watching the moon from a windowsill", "caption": "moonwatching" },
+  { "sample": true, "file": "train.svg", "alt": "A red train winding through the mountains", "caption": "the scenic route" }
 ]

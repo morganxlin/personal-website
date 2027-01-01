@@ -1,0 +1,63 @@
+---
+import Page from "../../layouts/Page.astro";
+import ExpandableNotes from "../../components/ExpandableNotes.astro";
+import entries from "../../data/words.json";
+
+const alphabet = new Intl.Collator("en", { sensitivity: "base", ignorePunctuation: true });
+const sorted = entries
+  .filter(entry => entry.word.trim())
+  .sort((a, b) => alphabet.compare(a.word.trim(), b.word.trim()));
+const words = sorted.filter(entry => entry.language !== "Latin" && !/\s/.test(entry.word.trim()));
+const sections = [
+  {
+    id: "phrases",
+    title: "phrases & idioms",
+    items: sorted.filter(entry => entry.language !== "Latin" && /\s/.test(entry.word.trim())),
+  },
+  {
+    id: "latin",
+    title: "Latin",
+    items: sorted.filter(entry => entry.language === "Latin"),
+  },
+];
+// Keep each column independent so opening a note never reshuffles the list.
+const midpoint = Math.ceil(words.length / 2);
+const columns = [words.slice(0, midpoint), words.slice(midpoint)].filter(column => column.length);
+---
+
+<Page title="growing my lex(icon)">
+  <div class="words">
+    <h1 class="words-title">growing my lex(icon)</h1>
+    {words.length > 0 && (
+      <div class="word-columns">
+        {columns.map(column => (
+          <ul class="star-list">
+            {column.map(({ word, notes, favorite }) => (
+              <li class:list={{ favorite }}><ExpandableNotes {notes}>{word}</ExpandableNotes></li>
+            ))}
+          </ul>
+        ))}
+      </div>
+    )}
+    <div class="word-columns accordion">
+      {sections.map(({ id, title, items }) => items.length > 0 && (
+        <details id={id}>
+          <summary><h2 class="words-title">{title}</h2></summary>
+          <ul class="star-list">
+            {items.map(({ word, notes }) => (
+              <li><ExpandableNotes {notes}>{word}</ExpandableNotes></li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+    <a href="/writing">← thoughts</a>
+  </div>
+</Page>
+
+<style>
+  .words-title { font-size: 23px; margin-bottom: 16px; }
+  .star-list > li.favorite::before { content: "✦"; color: var(--lavender); }
+  .words > a { font-size: 14px; }
+  .words > a:is(:hover, :focus-visible) { text-decoration-style: wavy; }
+</style>

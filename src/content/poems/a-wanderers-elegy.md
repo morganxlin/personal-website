@@ -3,7 +3,11 @@ sample: true
 title: "A Wanderer's Elegy"
 date: "2024-06-24"
 draft: false
-margin: ""
+publication: | 
+  [Noor Magazine](https://www.noormag.org/morgan-lin/wanderers-elegy)
+award: |
+  scholastic gold key
+margin: "my first attempt to write an elegy"
 related: []
 ---
 

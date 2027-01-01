@@ -4,6 +4,9 @@ import { readFile } from "node:fs/promises";
 import profile from "../../data/profile.json";
 import Page from "../../layouts/Page.astro";
 import DateLine from "../../components/DateLine.astro";
+import MarginText from "../../components/MarginText.astro";
+import Poem from "../../components/Poem.astro";
+import Footnotes from "../../components/Footnotes.astro";
 export async function getStaticPaths() {
   const essays = await getCollection("essays");
   const poems = await getCollection("poems");
@@ -18,8 +21,21 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { title, margin, related } = entry.data;
+const { publication, publicationUrl, award, awardUrl } = entry.data;
 const isEssay = entry.collection === "essays";
-const Content = isEssay ? (await render(entry)).Content : null;
+function lines(text = "", singleUrl?: string) {
+  const items = text.split("\n").map(line => line.trim()).filter(Boolean);
+  // Older poems may still use a separate URL for a single credit.
+  if (singleUrl && items.length === 1 && !items[0].includes("](")) {
+    return [`[${items[0]}](${singleUrl})`];
+  }
+  return items;
+}
+const publications = lines(publication, publicationUrl);
+const awards = lines(award, awardUrl);
+const essay = isEssay ? await render(entry) : null;
+const Content = essay?.Content;
+const essayNotes = essay?.remarkPluginFrontmatter.essayNotes;
 // Astro trims entry.body, which would remove first-line indentation.
 const verse = isEssay ? "" : (await readFile(entry.filePath, "utf8"))
   .replace(/\r\n/g, "\n")
@@ -28,16 +44,28 @@ const verse = isEssay ? "" : (await readFile(entry.filePath, "utf8"))
 ---
 
 <Page {title}>
-  <div class:list={["reading", { essay: isEssay, "full-poem": !isEssay && !margin }]}>
+  <div class:list={["reading", isEssay ? "essay" : "full-poem"]}>
     <h1>{title}</h1>
     <div class="byline">
       <a href="/#about">{profile.name}</a>
-      <DateLine {entry} />
+      <DateLine {entry} showTimestamp />
+      {(publications.length > 0 || awards.length > 0) && (
+        <div class="poem-credits">
+          {publications.map(item => (
+            <span>as seen in <MarginText text={item} /></span>
+          ))}
+          {awards.map(item => (
+            <span><span class="poem-star" aria-hidden="true">✧</span> <MarginText text={item} /></span>
+          ))}
+        </div>
+      )}
     </div>
-    <article>{Content ? <Content /> : <pre class="poem">{verse}</pre>}</article>
-    {margin && <aside>{margin}</aside>}
+    <article>
+      {Content ? <Content /> : <Poem {verse} notes={lines(margin)} />}
+    </article>
+    {essayNotes && <Footnotes {...essayNotes} />}
     <nav aria-label="More writing">
-      <a href={isEssay ? "/writing#essays" : "/writing/poems"}>
+      <a href={isEssay ? "/writing/essays" : "/writing/poems"}>
         ← {isEssay ? "all essays" : "all poems"}
       </a>
       {related.map(link => <a href={link.url}>{link.title}</a>)}

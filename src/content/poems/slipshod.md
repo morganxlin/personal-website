@@ -3,6 +3,8 @@ sample: true
 title: "slipshod"
 date: "2026-06-01"
 draft: false
+publication: |
+award: |
 margin: ""
 related: []
 ---
@@ -16,7 +18,7 @@ innocent flesh.
 gentle creatures ever born, 
 sullied by loose, 
 untethered chains. 
-gaze toward the sun ablaze. 
+gaze toward the sun ablaze[^1].
 
 free yet fettered. weepless smiles, 
 tears beguiled 
@@ -28,3 +30,5 @@ humans supple, minds so capable of bending.
 ever torn though ever born. 
 
 how it feels to walk the earth unknowingly.
+
+[^1]: inspired by plato's allegory of the cave 

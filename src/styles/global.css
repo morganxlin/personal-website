@@ -509,6 +509,7 @@ main > .desk {
 
 /* Individual essays and poems */
 .reading {
+  --reading-divider: 1px solid #d8ded8;
   margin-top: var(--gap);
   display: grid;
   grid-template-columns: minmax(0, 1fr) 165px;
@@ -527,14 +528,28 @@ main > .desk {
   gap: 10px 0;
   padding-bottom: 24px;
   margin-bottom: 26px;
-  border-bottom: 1px solid #d8ded8;
+  border-bottom: var(--reading-divider);
   font-size: 14px;
 }
-.byline > * + * {
+.byline > :is(time, small) {
   border-left: 1px solid;
   margin-left: 16px;
   padding-left: 16px;
   line-height: 1;
+}
+.poem-credits {
+  flex-basis: 100%;
+  display: grid;
+  gap: 4px;
+  color: var(--leaf);
+  font-size: 0.95em;
+}
+.poem-star {
+  font: 400 13px/1.6 var(--typed);
+}
+.poem-credits a:hover,
+.poem-footnote a:is(:hover, :focus-visible) {
+  text-decoration-style: wavy;
 }
 .essay article {
   max-width: none;
@@ -561,11 +576,49 @@ pre.poem {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-.reading aside {
-  grid-column: 2;
-  grid-row: 3;
-  font: italic 15px/1.5 var(--prose);
-  color: #58625c;
+.poem sup,
+.essay sup:has(.poem-ref) {
+  font-size: 0.75em;
+  line-height: 0;
+}
+.poem-returns {
+  display: flex;
+  gap: 0.5em;
+}
+.poem-ref,
+.poem-returns a {
+  color: var(--periwinkle);
+  text-decoration: none;
+}
+.poem-ref:is(:hover, :focus-visible),
+.poem-returns a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+.poem-ref:target,
+.poem-footnote:target {
+  background: #ebe5f5;
+  box-shadow: 0 0 0 3px #ebe5f5;
+  border-radius: 2px;
+}
+.poem-footnotes {
+  margin-top: 26px;
+  border-top: var(--reading-divider);
+  padding-top: 18px;
+  color: #706e6b;
+  font: 400 12px/1.6 var(--typed);
+}
+.poem-footnote {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 6px 0 0;
+  font: inherit;
+}
+.poem-footnote:not(:only-of-type) {
+  max-width: 64ch;
+}
+.poem-footnote a {
+  text-decoration-color: currentColor;
 }
 .reading nav {
   margin-top: 30px;
@@ -576,10 +629,6 @@ pre.poem {
 @media (max-width: 800px) {
   .reading {
     display: block;
-  }
-  .reading aside {
-    border-left: 2px solid #bdc9bf;
-    padding-left: 12px;
   }
   .writing-intro {
     grid-template-columns: 1fr;
@@ -601,7 +650,7 @@ pre.poem {
   .entry-date small {
     margin: 0;
   }
-  .byline > * + * {
+  .byline > :is(time, small) {
     margin-left: 9px;
     padding-left: 9px;
   }
@@ -612,23 +661,99 @@ pre.poem {
   }
 }
 
+/* Places and words */
+.words { width: min(100%, 760px); margin: var(--gap) auto 64px; }
+.words .word-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(24px, 5vw, 56px);
+  margin-bottom: 32px;
+}
+.word-columns.accordion { align-items: start; row-gap: 8px; }
+.word-columns > details > summary h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 44px;
+  margin: 0;
+}
+.word-columns .star-list { margin: 0; }
+@media (max-width: 660px) {
+  .words .word-columns { grid-template-columns: minmax(0, 1fr); }
+}
+.star-list { list-style: none; padding: 0; font: 18px/1.6 var(--typed); }
+.star-list > li { position: relative; padding: 0.35em 0 0.35em 1.8em; }
+.star-list > li::before {
+  content: "✧";
+  position: absolute;
+  top: 0.35em;
+  left: 4px;
+  color: var(--leaf);
+}
+.star-list > li:where(:nth-child(3n + 2))::before { color: var(--periwinkle); }
+.star-list > li:where(:nth-child(3n))::before { color: #a77620; }
+
 /* Saved links in src/content/inspiration.md */
 .inspiration {
   max-width: 730px;
   margin-top: var(--gap);
 }
-.inspiration h2 {
-  margin: 32px 0 12px;
-  padding-top: 18px;
+.inspiration h1 {
+  margin-bottom: 32px;
+}
+/* Only style the main sections. Place notes have their own smaller toggles. */
+.inspiration > details {
   border-top: 1px solid #d8ded8;
+}
+.inspiration > details:last-child {
+  border-bottom: 1px solid #d8ded8;
+}
+.inspiration > details > summary h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 18px 2px 18px 0;
   font-size: 26px;
+}
+.accordion > details > summary h2::after {
+  content: "+" / "";
+  font: 400 20px/1 var(--typed);
+  color: var(--leaf);
+}
+.accordion > details[open] > summary h2::after {
+  content: "−" / "";
+}
+.accordion > details > summary:is(:hover, :focus-visible),
+.accordion > details > summary:is(:hover, :focus-visible) h2::after {
+  color: var(--periwinkle);
+}
+.inspiration details[open]:has(> summary:only-child)::after {
+  content: "nothing saved yet";
+  display: block;
+  margin-bottom: 20px;
+  color: #706e6b;
+  font-size: 13px;
 }
 .inspiration ul {
   list-style: none;
   padding: 0;
+  margin: 0 0 24px;
 }
-.inspiration li {
-  margin: 12px 0;
+.inspiration li + li {
+  margin-top: 12px;
+}
+.inspiration li:has(> time) {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: clamp(12px, 3vw, 28px);
+}
+.inspiration li > time {
+  flex: none;
+  color: #706e6b;
+  font: italic 400 13px/1.5 var(--typed);
+  white-space: nowrap;
 }
 
 /* The toolbar floats with the page. */

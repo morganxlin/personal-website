@@ -3,6 +3,9 @@ sample: true
 title: "through Her, in Me"
 date: "2025-02-12"
 draft: false
+publication: |
+award: |
+  scholastic gold key
 margin: ""
 related: []
 ---

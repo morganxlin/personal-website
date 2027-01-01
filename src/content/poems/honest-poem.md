@@ -3,7 +3,12 @@ sample: true
 title: "My Honest Poem"
 date: "2024-03-30"
 draft: false
-margin: ""
+publication: |
+award: |
+  scholastic honorable mention
+margin: |
+  inspired by [rudy francisco](https://www.iamrudyfrancisco.com/)
+  wrote this in my junior honors english class
 related: []
 ---
 

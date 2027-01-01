@@ -3,6 +3,10 @@ sample: true
 title: "family, my home 家人, 我的家"
 date: "2024-011-20"
 draft: false
+publication: |
+  [Girls Write Now On the Art of the Craft](https://girlswritenow.org/news/a-musical-collaboration-between-girls-write-now-and-berklee-students/)
+award: |
+  scholastic honorable mention
 margin: ""
 related: []
 ---

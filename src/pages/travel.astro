@@ -1,0 +1,83 @@
+---
+import Page from "../layouts/Page.astro";
+import ExpandableNotes from "../components/ExpandableNotes.astro";
+import places from "../data/places.json";
+import { album } from "../album";
+
+// Combine the handwritten list and gallery locations before sorting.
+type Place = { name: string; notes?: string[]; photo?: string; home?: boolean };
+const stops = new Map<string, Place>();
+function addPlace({ name, notes, photo, home }: Place) {
+  const key = name.trim().toLowerCase();
+  if (!key) return;
+  const existing = stops.get(key);
+  if (!existing) stops.set(key, { name: name.trim(), notes, photo, home });
+  else if (!existing.photo) existing.photo = photo;
+}
+places.forEach(place => addPlace(typeof place === "string" ? { name: place } : place));
+album.forEach(({place, file, sample}) => {
+  if (place && !sample) addPlace({ name: place, photo: file });
+});
+
+// Keep the full name for photo matching, then shorten it for display.
+const usRegions = new Set(
+  "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA PR RI SC SD TN TX UT VT VA WA WV WI WY".split(" ")
+);
+type Visit = Place & { state: string };
+const countries = new Map<string, Visit[]>();
+for (const stop of stops.values()) {
+  const comma = stop.name.lastIndexOf(",");
+  const region = comma < 0 ? "" : stop.name.slice(comma + 1).trim();
+  const state = region === "Puerto Rico" ? "PR" : usRegions.has(region) ? region : "";
+  const country = state ? "United States" : region || "Other places";
+  const name = state || !region ? stop.name : stop.name.slice(0, comma).trim();
+  if (!countries.has(country)) countries.set(country, []);
+  countries.get(country)!.push({ ...stop, name, state });
+}
+const groups = [...countries].sort(([a], [b]) => a.localeCompare(b, "en"));
+for (const visits of countries.values()) {
+  visits.sort((a, b) => a.state.localeCompare(b.state, "en") || a.name.localeCompare(b.name, "en"));
+}
+---
+
+<Page title="places">
+  <div class="travel">
+    <h1>places i’ve visited &amp; lived in</h1>
+    <div class="accordion">
+      {groups.map(([country, visits]) => (
+        <details>
+          <summary><h2>{country}</h2></summary>
+          <ul class="star-list" aria-label={country}>
+            {visits.map(({ name, photo, notes, home }) => (
+              <li class:list={{ home }}>
+                <ExpandableNotes {notes}>
+                  {photo ? <a href={`/photos#photo-${encodeURIComponent(photo)}`}>{name}</a> : name}
+                </ExpandableNotes>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+    <a class="back" href="/photos">← photos</a>
+  </div>
+</Page>
+
+<style>
+  .travel { width: min(100%, 520px); margin: var(--gap) auto 64px; }
+  h1 { font-size: clamp(30px, 5vw, 42px); margin-bottom: 30px; text-wrap: balance; }
+  .accordion { margin-bottom: 40px; font: 18px/1.6 var(--typed); }
+  .accordion :global(h2) {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0;
+    padding: 0.45em 0;
+    font: inherit;
+    letter-spacing: normal;
+  }
+  ul { margin: 0 0 12px; }
+  li.home::before { content: "✦"; color: var(--lavender); }
+  .back { font-size: 14px; }
+  a:is(:hover,:focus-visible) { text-decoration-style: wavy; }
+</style>

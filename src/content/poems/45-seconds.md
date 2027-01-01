@@ -3,7 +3,10 @@ sample: true
 title: "45 seconds"
 date: "2024-07-17"
 draft: false
-margin: ""
+publication: |
+award: |
+  scholastic silver key
+margin: "wrote this hastily at 3am, worried my mom would take my phone"
 related: []
 ---
 

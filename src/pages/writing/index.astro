@@ -7,8 +7,7 @@ import ReadingList from "../../components/ReadingList.astro";
   <div class="writing-intro">
     <div>
       <h1>Thoughts</h1>
-      <!-- sample: true -->
-      <p>Essays, poems, and questions I haven't answered. Some of it is still growing.</p>
+      <p>Essays, poems, and questions.<br />also my favorite <a href="/writing/words">words</a>.</p>
     </div>
     <Garden />
   </div>
@@ -16,3 +15,10 @@ import ReadingList from "../../components/ReadingList.astro";
     <ReadingList kind="essays" />
   </div>
 </Page>
+
+<style>
+  .writing-intro p a {
+    color: var(--periwinkle);
+    text-decoration: underline wavy 1.5px;
+  }
+</style>

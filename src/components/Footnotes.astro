@@ -1,0 +1,33 @@
+---
+import MarginText from "./MarginText.astro";
+
+interface Props {
+  numbered: [string, { text: string; references: string[] }][];
+  general: string[];
+}
+
+const { numbered, general } = Astro.props;
+---
+{(numbered.length > 0 || general.length > 0) && (
+  <div class="poem-footnotes" role="note">
+    {numbered.map(([number, note]) => (
+      <p class="poem-footnote" id={`note-${number}`} tabindex="-1">
+        <span class="poem-returns">
+          {note.references.length === 0 && number}
+          {note.references.map((id, index) => (
+            <a href={`#${id}`} aria-label={`Return to reference ${index + 1} for footnote ${number}`}>
+              {index === 0 ? number : `↩${index + 1}`}
+            </a>
+          ))}
+        </span>
+        <span><MarginText text={note.text} /></span>
+      </p>
+    ))}
+    {general.map(text => (
+      <p class="poem-footnote">
+        <span class="poem-star" aria-hidden="true">✧</span>
+        <span><MarginText {text} /></span>
+      </p>
+    ))}
+  </div>
+)}
