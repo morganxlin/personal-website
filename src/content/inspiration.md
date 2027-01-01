@@ -4,6 +4,10 @@
 Leave a blank line above and below the list.
 
 - [Title](https://example.org) — Creator
+  - Add a note with two spaces and a dash, directly below an entry.
+  - Add another note here, including [links](https://example.org) if you like.
+
+For books, put the indented notes on the lines after </time>.
 
 Anything you write outside comments will be public when you deploy.
 -->
@@ -42,14 +46,41 @@ Anything you write outside comments will be public when you deploy.
 - <span>[Symposium](https://classics.mit.edu/Plato/symposium.html) — Plato</span> <time datetime="2025-09">sep 2025</time>
 - <span>[The Bell Jar](https://www.faber.co.uk/product/9780571081783-the-bell-jar/) — Sylvia Plath</span> <time datetime="2025-08">aug 2025</time>
 - <span>[The Time Traveler’s Wife](https://www.penguin.co.uk/books/358096/the-time-travelers-wife-by-niffenegger-audrey/9780099464464) — Audrey Niffenegger</span> <time datetime="2025-03">mar 2025</time>
+- <span>[The Dead](https://en.wikisource.org/wiki/Dubliners/The_Dead) — James Joyce</span> <time datetime="2025-03">mar 2025</time>
 - <span>[Medea](https://classics.mit.edu/Euripides/medea.html) — Euripides</span> <time datetime="2025-02">feb 2025</time>
+- <span>[The Turn of the Screw](https://www.gutenberg.org/ebooks/209) — Henry James</span> <time datetime="2025-01">jan 2025</time>
 - <span>[Hamlet](https://www.folger.edu/explore/shakespeares-works/hamlet/) — William Shakespeare</span> <time datetime="2024-12">dec 2024</time>
+- <span>[Tess of the d’Urbervilles](https://www.gutenberg.org/ebooks/110) — Thomas Hardy</span> <time datetime="2024-09">sep 2024</time>
 - <span>[Beloved](https://www.penguinrandomhouse.com/books/117647/beloved-pulitzer-prize-winner-by-toni-morrison/9780525659273/) — Toni Morrison</span> <time datetime="2024-08">aug 2024</time>
+- <span>[The Stranger](https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/9780679420262/) — Albert Camus</span> <time datetime="2024-08">aug 2024</time>
+- <span>[Jane Eyre](https://www.gutenberg.org/ebooks/1260) — Charlotte Brontë</span> <time datetime="2024-02">feb 2024</time>
+- <span>[Little Women](https://www.gutenberg.org/ebooks/514) — Louisa May Alcott</span> <time datetime="2023-03">mar 2023</time>
+- <span>[The Great Gatsby](https://www.gutenberg.org/ebooks/64317) — F. Scott Fitzgerald</span> <time datetime="2022-12">dec 2022</time>
 
 </details>
 
 <details>
 <summary><h2 id="poems">Poems</h2></summary>
+
+- [The Love Song of J. Alfred Prufrock](https://www.poetryfoundation.org/poetrymagazine/poems/44212/the-love-song-of-j-alfred-prufrock) — T. S. Eliot
+- [Blackberry-Picking](https://www.poetryfoundation.org/poems/50981/blackberry-picking) — Seamus Heaney
+- [Ode to My Socks](https://poets.org/poem/ode-my-socks) — Pablo Neruda
+- [The Shepherd’s Wife’s Song](https://allpoetry.com/The-Shepherd's-Wife's-Song) — Robert Greene
+  - this was my friend lucy's favorite poem
+- [A Valediction: Forbidding Mourning](https://www.poetryfoundation.org/poems/44131/a-valediction-forbidding-mourning) — John Donne
+- [Kubla Khan](https://www.poetryfoundation.org/poems/43991/kubla-khan) — Samuel Taylor Coleridge
+  - a poem once came to me in a dream and carried me back three years to the day i read these lines
+- [Ode to the Artichoke](https://www.ncronline.org/news/ode-artichoke) — Pablo Neruda
+- [The Summer Day](https://poets.org/poem/summer-day) — Mary Oliver
+- [Someday I’ll Love Ocean Vuong](https://poetryarchive.org/poem/someday-ill-love-ocean-vuong/) — Ocean Vuong
+- [Hum](https://www.spiritualityandpractice.com/book-reviews/excerpts/view/14854/new-and-selected-poems) — Mary Oliver
+- [Before the Fire](https://www.shortbeasts.com/flash-fiction/before-fire/) — Litsa Dremousis
+- [If—](https://poets.org/poem/if) — Rudyard Kipling
+- [Against Opulence](https://www.poetryfoundation.org/poetrymagazine/poems/161139/against-opulence) — Kimiko Hahn
+- [Harlem Shadows](https://poets.org/poem/harlem-shadows-0) — Claude McKay
+- [If We Must Die](https://poets.org/poem/if-we-must-die) — Claude McKay
+- [The Tropics in New York](https://poets.org/poem/tropics-new-york-0) — Claude McKay
+- [Phenomenal Woman](https://www.poetryfoundation.org/poems/48985/phenomenal-woman) — Maya Angelou
 
 </details>
 

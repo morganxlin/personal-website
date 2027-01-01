@@ -743,6 +743,20 @@ pre.poem {
 .inspiration li + li {
   margin-top: 12px;
 }
+.inspiration-notes, .inspiration-notes > summary { display: inline; }
+.inspiration-notes > summary { padding: 0.25em 0.5em; color: var(--leaf); }
+.inspiration-notes > summary::after { content: "+" / ""; }
+.inspiration-notes[open] > summary::after { content: "−" / ""; }
+.inspiration-notes > summary:is(:hover, :focus-visible) { color: var(--periwinkle); }
+.inspiration-notes > ul { margin: 0; }
+.inspiration-notes li {
+  position: relative;
+  padding-left: 1rem;
+  margin: 0.35rem 0 0;
+  color: #706e6b;
+  font: 13px/1.65 var(--typed);
+}
+.inspiration-notes li::before { content: "✧" / ""; position: absolute; left: 0; }
 .inspiration li:has(> time) {
   display: flex;
   align-items: baseline;
