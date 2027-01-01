@@ -28,9 +28,11 @@ import { album } from "../album";
 
   <photo-album>
     <div class="prints">
-      {album.map(async ({ file, image, alt, caption, place, date }, i) => {
+      {album.map(async ({ file, image, alt, caption, place, placeLabel, date }, i) => {
         const full = await getImage({src: image, width: Math.min(1920, image.width)});
-        const label = [caption, place, date].filter(Boolean).join(" · ");
+        const shortDate = date?.replace(/^(January|February|March|April|May|June|July|August|September|October|November|December)\b/i,
+          month => month.slice(0, 3).toLowerCase());
+        const label = [caption, placeLabel || place, shortDate].filter(Boolean).join(" · ");
         return (
           <figure id={"photo-" + file} style={`--ratio: ${image.width / image.height}`}>
             <a href={full.src} data-astro-reload aria-haspopup="dialog" data-ratio={image.width / image.height}>

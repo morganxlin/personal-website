@@ -1,4 +1,65 @@
 [
+  {
+    "file": "garachico-december-2026.jpg",
+    "alt": "Terracotta rooftops and palm trees stretch toward green hills beneath low clouds in Garachico.",
+    "place": "North Tenerife, Spain",
+    "placeLabel": "Garachico, Tenerife",
+    "date": "December 2026"
+  },
+  {
+    "file": "masca-december-2026.jpg",
+    "alt": "A woman in a bright pink scarf stands by a railing overlooking Masca’s sunlit valley and palm-covered hillsides.",
+    "place": "South Tenerife, Spain",
+    "placeLabel": "Masca, Tenerife",
+    "date": "December 2026"
+  },
+  {
+    "file": "teide-national-park-december-2026.jpg",
+    "alt": "A woman smiles back at the camera as she walks across volcanic terrain with Mount Teide behind her under a clear blue sky.",
+    "place": "South Tenerife, Spain",
+    "placeLabel": "Teide National Park, Tenerife",
+    "date": "December 2026"
+  },
+  {
+    "file": "los-gigantes-december-2026.jpg",
+    "alt": "A wave breaks over the dark stone wall of a turquoise seawater pool where people are swimming in Los Gigantes.",
+    "place": "South Tenerife, Spain",
+    "placeLabel": "Los Gigantes, Tenerife",
+    "date": "December 2026"
+  },
+  {
+    "file": "anaga-rural-park-december-2026.jpg",
+    "alt": "A woman in a colorful patterned dress looks up at moss-covered branches in the forest at Anaga Rural Park.",
+    "place": "North Tenerife, Spain",
+    "placeLabel": "Anaga Rural Park, Tenerife",
+    "date": "December 2026"
+  },
+  {
+    "file": "austin-november-2026.jpg",
+    "alt": "A smiling attendee wearing a conference badge stands in front of the University Blockchain Conference banner in Austin.",
+    "place": "Austin, TX",
+    "placeLabel": "Austin, Texas",
+    "date": "November 2026"
+  },
+  {
+    "file": "capri-august-2026.jpg",
+    "alt": "White houses dot Capri’s green hillside beneath rocky cliffs, overlooking a harbor and boats on the blue sea.",
+    "place": "Capri, Italy",
+    "date": "August 2026"
+  },
+  {
+    "file": "nazare-april-2026.jpg",
+    "alt": "A view from above Nazaré’s red rooftops and broad sandy beach, with waves curling along the shore and a gull perched on the cliff.",
+    "place": "Nazaré, Portugal",
+    "date": "April 2026"
+  },
+  {
+    "file": "lafayette-square-july-2022.jpg",
+    "alt": "Twin spires of a white cathedral rise above a palm tree against a bright blue sky in Savannah.",
+    "place": "Savannah, GA",
+    "placeLabel": "Lafayette Square, Savannah",
+    "date": "July 2022"
+  },
   { "sample": true, "file": "walk.svg", "alt": "A winding path to a cottage", "caption": "the walk home" },
   { "sample": true, "file": "table.svg", "alt": "An open book, tea and cherries on a gingham tablecloth", "caption": "a good table" },
   { "sample": true, "file": "garden.svg", "alt": "A patch of pastel flowers", "caption": "someone’s garden" },

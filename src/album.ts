@@ -6,6 +6,7 @@ type Photo = {
   alt?: string;
   caption?: string;
   place?: string;
+  placeLabel?: string;
   date?: string;
   sample?: boolean;
 };
