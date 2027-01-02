@@ -81,6 +81,8 @@ Anything you write outside comments will be public when you deploy.
 - [If We Must Die](https://poets.org/poem/if-we-must-die) — Claude McKay
 - [The Tropics in New York](https://poets.org/poem/tropics-new-york-0) — Claude McKay
 - [Phenomenal Woman](https://www.poetryfoundation.org/poems/48985/phenomenal-woman) — Maya Angelou
+- [Meditation on a Grapefruit](https://www.poetryfoundation.org/poetrymagazine/poems/52980/meditation-on-a-grapefruit) — Craig Arnold
+  - read this in my acs common lecture and loved it
 
 </details>
 
